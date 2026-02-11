@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q3 Seatwork 2 - Frosted Glass Aero</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: #ffffff;
+    background: url("https://i.pinimg.com/736x/d3/b4/50/d3b450a5f9da97ebcc5cb3e4454d7638.jpg") center/cover no-repeat fixed;
+}
+body::before {
+    content: "";
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: inherit;
+    filter: blur(14px) brightness(0.7);
+    z-index: -1;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    transition: all 0.4s ease;
+    transform: translateY(0);
+}
+.glass:hover {
+    background: rgba(255,255,255,0.22);
+    box-shadow: 0 16px 48px rgba(0,0,0,0.3), 0 0 25px rgba(255,255,255,0.15);
+    transform: translateY(-8px) scale(1.02);
+}
+
+.navbar {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+input.form-control {
+    border-radius: 12px;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    transition: all 0.2s;
+}
+input.form-control::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+input.form-control:focus {
+    background: rgba(255,255,255,0.28);
+    border-color: rgba(255,255,255,0.5);
+    box-shadow: 0 0 12px rgba(255,255,255,0.2);
+    color: #fff;
+}
+
+button {
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background: linear-gradient(145deg, rgba(255,255,255,0.2), rgba(255,255,255,0.1));
+    color: #fff;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+button:hover {
+    background: linear-gradient(145deg, rgba(255,255,255,0.35), rgba(255,255,255,0.2));
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25), 0 0 12px rgba(255,255,255,0.3);
+    transform: translateY(-4px) scale(1.03);
+}
+
+.card {
+    border-radius: 20px;
+    background: linear-gradient(to bottom right, rgba(255,255,255,0.12), rgba(255,255,255,0.08));
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    color: #fff;
+    transition: all 0.4s ease;
+    transform: translateY(0);
+}
+.card:hover {
+    background: linear-gradient(to bottom right, rgba(255,255,255,0.25), rgba(255,255,255,0.15));
+    box-shadow: 0 16px 48px rgba(0,0,0,0.3), 0 0 25px rgba(255,255,255,0.15);
+    transform: translateY(-8px) scale(1.03);
+}
+
+.sidebar .glass {
+    padding: 20px;
+}
+.sidebar img {
+    border-radius: 16px;
+    max-height: 120px;
+}
+
+h2, h5 {
+    font-weight: 600;
+}
+p, small {
+    font-weight: 400;
+    color: rgba(255,255,255,0.95);
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark px-4">
+    <span class="navbar-brand fw-bold">Product Locator</span>
+    <div class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn">Search</button>
+    </div>
+</nav>
+
+<div class="container-fluid mt-4">
+    <div class="row">
+
+        <div class="col-md-3 sidebar">
+            <div class="glass mb-3">
+                <h5>Products & Discounts</h5>
+                <button class="w-100 mb-2"><img src="https://i.pinimg.com/736x/59/22/1e/59221e1b9039ed781c0100bcf6cd0f0a.jpg" class="img-fluid mb-2" style="max-height: 30px;"> MP3 Player (WITH FREE EARPHONES)</button>
+                <button class="w-100 mb-2"><img src="https://i.pinimg.com/1200x/91/98/42/9198422ab21a1db7d730c2d482a3bdfb.jpg" class="img-fluid mb-2" style="max-height: 30px;"> Portable CD Player (WITH FREE EARPHONES)</button>
+                <button class="w-100 mb-2"><img src="https://i.pinimg.com/736x/22/73/a7/2273a7b2835475826942d9e99f8141c5.jpg" class="img-fluid mb-2" style="max-height: 30px;"> iPod</button>
+                <hr style="border-color: rgba(255,255,255,0.3);">
+                <p>You are eligible for: <b>₱0.00</b></p>
+                <img src="https://i.pinimg.com/736x/cf/5f/27/cf5f270554ed6baf53d896042237ec7d.jpg" style="max-height:300px">
+            </div>
+        </div>
+
+        <div class="col-md-6 text-center">
+            <h2>Want some physical media?</h2>
+            <p>Enter your budget and let’s find the right one for you!</p>
+
+            <input type="number" id="budget" class="form-control form-control-lg mx-auto mb-4" style="max-width:500px;" placeholder="Enter your budget...">
+
+            <div class="card p-4 mx-auto" style="max-width:400px;">
+                <img src="https://i.pinimg.com/736x/a5/3b/b0/a53bb038f3e8208b716870433d960586.jpg">
+                <button type="button" onclick="calculate()" class="w-100">Calculate</button>
+                <hr style="border-color: rgba(255,255,255,0.3);">
+                <p id="display" class="fw-bold"></p>
+            </div>
+        </div>
+
+        <div class="col-md-3 sidebar">
+            <div class="glass text-center mb-3 p-3">
+                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/63/SM_Supermalls_logo_2022.svg/2048px-SM_Supermalls_logo_2022.svg.png" class="img-fluid mb-2" style="max-height: 30px;">
+                <small>SM City Fairview</small>
+            </div>
+            <div class="glass text-center p-3">
+                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/63/SM_Supermalls_logo_2022.svg/2048px-SM_Supermalls_logo_2022.svg.png" class="img-fluid mb-2" style="max-height: 30px;">
+                <small>SM North EDSA</small>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function calculate() {
+    var budget = Number(document.getElementById("budget").value);
+    var result = "";
+
+    if (budget >= 10000) {
+        result = "You can afford an iPod 🎵";
+    } else if (budget >= 5000) {
+        result = "You can afford a Portable CD Player 💿";
+    } else if (budget >= 2000) {
+        result = "You can afford an MP3 Player 🎧";
+    } else {
+        result = "Sorry, your budget is too low 😢";
+    }
+
+    document.getElementById("display").innerHTML = result;
+}
+</script>
+
+</body>
+</html>
